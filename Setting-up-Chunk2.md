@@ -17,7 +17,9 @@ Now it is time to edit the mfschunkserver.cfg file and add the masterserver to t
 Now it is time to set up the drive for use with MooseFS. To begin, use the command `parted -l` to list out drives on the system. In our case, the drive we were using was called "sdb" and was mounted at "/dev/sdb". After figuring out what drive to use, it is time to configure it for gpt and make it use xfs. This begins with the command: `parted --align optimal /dev/[DRIVE NAME]`. For us it was `parted --align optimal /dev/sdb`. This opens the parted command interface, where commands to configure the drive can be made. We then used the following commands:
 
 `mklabel gpt`
+
 `mkpart mfschunks2 0% 100%`
+
 `q`
 
 
