@@ -1,25 +1,23 @@
 ### Given two new Ubuntu boxes: 
 
-sign into default user
+sign into the Ubuntu default user and create a new user and password, and upgrade that user to have sudo privilege's 
 
-create a new user and password, and upgrade that user to have sudo privilege's 
+- _sudo adduser "example_username"_
 
-- sudo adduser "example_username"
+- _passwd "example_username"_ 
 
-- passwd "example_username" 
+- _sudo usermod -aG sudo "example_username"_ 
 
-- sudo usermod -aG sudo "example_username" 
+**logout of the default user and login to the newly created sudo user**
 
-logout of the default user and login to the newly created sudo user
+### Configure network on client machine: 
 
-Configure networks on client machines: 
-
-Configure the 00-installer-config file in the /etc/netplan directory
+Configure the **00-installer-config.yaml** file in the _/etc/netplan_ directory
 ![image](https://user-images.githubusercontent.com/71137013/158440557-c658081e-f780-44f7-ad88-2599daaa6a8c.png)
 
-run a netplan try, and netplan apply to test the network configuration
+run a _netplan try_, and _netplan apply_ to test and apply the current network configuration
 
-Add DNS A-records and reverse-records to your DNS manager for every clients hostname and coordinating address
+Add **DNS records** and **reverse-records** to your DNS manager for every clients hostname and coordinating address
 
 test connectivity via pings to the master box, and 8.8.8.8, as well as google.com for DNS connectivity
 
