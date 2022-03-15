@@ -14,3 +14,5 @@ _controller_* (10.0.5.90/24): Ubuntu 20.04
 
 A client will need _apache2_ installed, pick one of the client machines and remember which one is hosting the Apache web server.  
 To install _apache2_: `sudo apt update` then `sudo apt install apache2`
+
+![image](https://user-images.githubusercontent.com/71033480/158438597-f4036d3f-9a5d-412d-963d-0888fa4f613a.png)
