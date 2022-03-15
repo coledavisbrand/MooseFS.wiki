@@ -27,4 +27,4 @@ Now that we've added our Chunkserver to the Master Server, we can go ahead and c
 parted --align optimal /dev/scb
 (parted) mklabel gpt
 (parted) mkpart mfschunks1 0% 100%
-(parted) q```
+(parted) q
