@@ -37,5 +37,5 @@ reload: `firewall-cmd --reload`
   
 **Navigate to the MooseFS Web Gui**  
 Using a browser on mgmt01, navigate to the IP of the master server on port 9425.  
-_10.0.5.50:9425_  
+Example: _10.0.5.50:9425_  
 ![image](https://user-images.githubusercontent.com/71033480/158443025-d4dc88e1-981b-4367-804d-bd8ad5942a74.png)
