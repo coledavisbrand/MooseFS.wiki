@@ -15,4 +15,6 @@ logout of the default user and login to the newly created sudo user
 Configure networks on client machines: 
 
 Configure the 00-installer-config file in the /etc/netplan directory
+![image](https://user-images.githubusercontent.com/71137013/158440557-c658081e-f780-44f7-ad88-2599daaa6a8c.png)
+
 
