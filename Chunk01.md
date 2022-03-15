@@ -1,23 +1,18 @@
-## Configuring the MooseFS Repository
-First things first, we have to set up the repos for MooseFS. You can do this with these two commands:
+## Installing and Configuring CentOS 7 Chunkserver
+**Add the MooseFS repository**  
+`curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
+`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`  
 
-`curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`
-
-`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`
-
-## Installing the MooseFS Chunkserver
-Next, to install the Chunkserver, type in the command:
-`yum install moosefs-chunkserver`
-
-## Pointing the Newly Created Chunkserver to the Master Server
-Now, we have to point the Chunkserver we created to the MooseFS Master server. This can be done by going into the .cfg for the MooseFS Chunkserver, and changing the MASTER_HOST variable to equal the name of our Master Host Server (in this case, master-nicholas).
-The commands needed are: 
-
-`cd /etc/mfs`
-
-`vi mfschunkserver.cfg`
-
-Once you're in the .cfg, go down to the line listed below, and change the MASTER_HOST name
+**Install the MooseFS Chunkserver**  
+install: `yum install moosefs-chunkserver`  
+  
+**Pointing the Newly Created Chunkserver to the Master Server**
+Now, we have to point the Chunkserver we created to the MooseFS Master server. This can be done by going into the .cfg for the MooseFS Chunkserver, and changing the MASTER_HOST variable to equal the name of our Master Host Server (in this case, master-nicholas).  
+  
+`cd /etc/mfs`  
+`vi mfschunkserver.cfg`  
+  
+Once you're in the .cfg, go to the line listed below, and change the MASTER_HOST name  
 ![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
 
 ## Creating and Formatting a Partition on the Second Drive
