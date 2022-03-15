@@ -12,7 +12,7 @@ test connectivity via pings to the master box, and 8.8.8.8, as well as google.co
 **Install MooseFS Client and Dependencies**  
 `sudo apt install fuse libfuse2`  
 `sudo apt install moosefs-client`  
-update: ``sudo apt update`  
+update: `sudo apt update`  
   
 **Mount the Client to the MooseFS Filesystem**  
 `mkdir -p /mnt/mfs`  
