@@ -35,6 +35,12 @@ To give privileges, run the following commands:
 
 `chmod 770 /mnt/mfschunks2`
 
-Then to add the mountpoints 
+Then to add the mount points in the /etc/mfs/mfshdd.cfg file. This is done by editing it with nano, and then appending the directory path for the mount points, which in our case was "/mnt/mfschunks2".
+
+Ending it all off with simply starting and enabling the daemon, with the commands:
+
+`systemctl start moosefs-chunkserver.service`
+
+`systemctl enable moosefs-chunkserver.service`
 
 
