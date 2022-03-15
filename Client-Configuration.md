@@ -1,4 +1,4 @@
-Given two new Ubuntu boxes: 
+### Given two new Ubuntu boxes: 
 
 sign into default user
 
