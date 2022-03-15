@@ -15,13 +15,12 @@ test connectivity via pings to the master box, and 8.8.8.8, as well as google.co
 update: ``sudo apt update`  
   
 **Mount the Client to the MooseFS Filesystem**  
-`mkdir -p /root/moosemount`  
-`mfsmount /root/moosemount -H <hostname of master server>`  
-A successfuly mount will return this:  
-![image](https://user-images.githubusercontent.com/71033480/158446970-5f8d088a-bfee-41ad-a36b-a69edd2d9e33.png)
-
-
-Mount an Apache2 client
+`mkdir -p /mnt/mfs`  
+`mfsmount /mnt/mfs -H <hostname of master server>`  
+A successful mount will return this:  
+![image](https://user-images.githubusercontent.com/71033480/158446970-5f8d088a-bfee-41ad-a36b-a69edd2d9e33.png)  
+  
+**Mount the apache2 client**
 
 in the /var/www/html/moosemount  directory: 
 
