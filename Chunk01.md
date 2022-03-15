@@ -1,8 +1,8 @@
 ## Configuring the MooseFS Repository
 First things first, we have to set up the repos for MooseFS. You can do this with these two commands:
 
-`curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS
-curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`
+`curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`
+`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`
 
 ## Installing the MooseFS Chunkserver
 Next, to install the Chunkserver, type in the command:
