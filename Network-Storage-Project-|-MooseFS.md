@@ -1,6 +1,6 @@
 # MooseFS Installation and Configuration Guide
 ## Introduction
-For this project our group consisting of Cole Davis-Brand, Nicholas Jones, Micah Kezar, and Zach Morin, configured MooseFS on a cluster of CentOS and Ubuntu 20.04 machines. The goal of this project was to deploy a Apache using a distributed file system as the storage. Our cluster required 7 different machines, 3 client machines, 2 chunkservers, 1 metalogger, and 1 master server. We also used a Windows 2016 Server with a GUI as the interface in which we accessed the MooseFS web GUI.
+For this project our group consisting of Cole Davis-Brand, Nicholas Jones, Micah Kezar, and Zach Morin, configured MooseFS on a cluster of CentOS and Ubuntu 20.04 machines. The goal of this project was to deploy a Apache using a distributed file system as the storage. Our cluster required 7 different machines, 3 client machines, 2 chunkservers, 1 metalogger, and 1 master server. We also used mgmt01, which is a Windows 2016 Server with a GUI, as the interface to access the MooseFS web GUI.
 ### Cluster Architecture 
 ![image](https://user-images.githubusercontent.com/71033480/158438763-404a840c-163b-401f-9cc6-e53e89a7e0b1.png)
 ### Requirements and Networking
@@ -35,3 +35,7 @@ start: `systemctl start moosefs-master`
 `firewall-cmd --zone=public --add-port=9425/tcp --permanent`  
 reload: `firewall-cmd --reload`  
   
+**Navigate to the MooseFS Web Gui**  
+Using a browser on mgmt01, navigate to the IP of the master server on port 9425.  
+_10.0.5.50:9425_  
+![image](https://user-images.githubusercontent.com/71033480/158443025-d4dc88e1-981b-4367-804d-bd8ad5942a74.png)
