@@ -19,6 +19,26 @@ Configure the 00-installer-config file in the /etc/netplan directory
 
 run a netplan try, and netplan apply to test the network configuration
 
+Add DNS A-records and reverse-records to your DNS manager for every clients hostname and coordinating address
+
 test connectivity via pings to the master box, and 8.8.8.8, as well as google.com for DNS connectivity
+
+
+Configure and add MooseFS Repository with appropriate entry
+
+wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -
+
+echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list
+
+Install MooseFS Client and Dependencies
+
+- sudo apt install fuse libfuse2
+- sudo apt install moosefs-client
+
+It may be necessary to issue a apt update
+
+
+
+
 
 
