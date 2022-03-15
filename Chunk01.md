@@ -46,10 +46,10 @@ chown mfs:mfs /mnt/mfschunks1
 chmod 770 /mnt/mfschunks1
 ```
 
-In `/etc/mfs/mfshdd.cfg`, add `/mnt/mfs` on a new line somewhere in the file.
+In `/etc/mfs/mfshdd.cfg`, add `/mnt/mfs` on a new line at the bottom of the file. This is our mountpoint.  
 
-## Starting the MooseFS Chunkserver
-Lastly, all we have to do now is start our Chunkserver, and hope it works. 
+**Starting the MooseFS Chunkserver**  
+Lastly, all we have to do now is start our Chunkserver. 
 ```
 systemctl enable moosefs-chunkserver
 systemctl start moosefs-chunkserver
