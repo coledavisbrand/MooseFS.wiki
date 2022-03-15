@@ -20,7 +20,7 @@ To install _apache2_: `sudo apt update` then `sudo apt install apache2`
 ## Configuring the Master Server
 Add the MooseFS repository  
 `curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
-`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`
+`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`  
 Install, enable and start the MooseFS Master Server with a Web GUI  
 install: `yum install moosefs-master moosefs-cgi moosefs-cgiserv moosefs-cli`  
 enable: `systemctl enable moosefs-master`  
