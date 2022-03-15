@@ -16,7 +16,7 @@ Once you're in the .cfg, go to the line listed below, and change the MASTER_HOST
 ![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
 
 **Creating and Formatting a Partition on the Second Drive**  
-**Now that we've added our Chunkserver to the Master Server, we can go ahead and create and format a partition on the second drive.**  
+Now that we've added our Chunkserver to the Master Server, we can go ahead and create and format a partition on the second drive.   
   
 ```
 parted -l
@@ -25,7 +25,7 @@ parted --align optimal /dev/scb
 (parted) mkpart mfschunks1 0% 100%
 (parted) q
 ```
-**Once that's done, we can go ahead and install the dependency:**    
+Once that's done, we can go ahead and install the dependency:  
   
 ```
 yum install xfsprogs
@@ -37,7 +37,7 @@ Inside `/etc/fstab`, add the following TAB Key separated values:
 /dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
 ```
 
-Next, let's create a mount directory, mount the newly created partition, and give MooseFS the ability to make changes: 
+Next, let's create a mount directory, mount the newly created partition, and give MooseFS the ability to make changes:  
 ```
 mkdir /mnt/mfschunks1
 mount /mnt/mfschunks1
