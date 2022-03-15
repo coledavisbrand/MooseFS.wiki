@@ -16,5 +16,5 @@ The commands needed are:
 `cd /etc/mfs`
 
 `vi mfschunkserver.cfg`
-
+Once you're in the .cfg, go down to the line listed below, and change the MASTER_HOST name
 ![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
