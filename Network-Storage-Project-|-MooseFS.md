@@ -41,4 +41,4 @@ Example: _10.0.5.50:9425_ or _master-nicholas:9425_
   
 *The first time you access the web GUI you may be asked to enter the hostname of the master server  
   
-![image](https://user-images.githubusercontent.com/71033480/158443025-d4dc88e1-981b-4367-804d-bd8ad5942a74.png)
+![image](https://user-images.githubusercontent.com/71033480/158443730-85b31aab-8724-4966-98a4-79b40e8760bb.png)
