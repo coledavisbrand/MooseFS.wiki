@@ -23,7 +23,8 @@ Once you're in the .cfg, go down to the line listed below, and change the MASTER
 ## Creating and Formatting a Partition on the Second Drive
 Now that we've added our Chunkserver to the Master Server, we can go ahead and create and format a partition on the second drive. This can be done using the following commands:
 
-```parted -l
+```
+parted -l
 parted --align optimal /dev/scb
 (parted) mklabel gpt
 (parted) mkpart mfschunks1 0% 100%
