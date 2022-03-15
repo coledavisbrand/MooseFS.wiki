@@ -2,7 +2,7 @@
 All commands ran as root.
 
 ## Setting up the Ubuntu Box (Networking)
-Run the command `nano '/etc/netplan/00-installer-config` and replace the info with this:
+Run the command `nano /etc/netplan/00-installer-config` and replace the info with this:
 ![image](https://user-images.githubusercontent.com/71420491/158445769-41f77fec-1ff2-41dd-9b18-24a6ad274b8f.png)
 Just replace the relevant IP addresses and domain. After saving that, run `netplan apply`.
 
