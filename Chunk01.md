@@ -41,3 +41,12 @@ Inside `/etc/fstab`, add the following TAB Key separated values:
 ```
 /dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
 ```
+
+Next, let's create a mount directory, mount the newly created partition, and give MooseFS the ability to make changes: 
+```
+mkdir /mnt/mfschunks1
+mount /mnt/mfschunks1
+chown mfs:mfs /mnt/mfschunks1
+chmod 770 /mnt/mfschunks1
+```
+```
