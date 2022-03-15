@@ -32,7 +32,8 @@ yum install xfsprogs
 mkfs.xfs /dev/sdb1
 ```
 
-Inside `/etc/fstab`, add the following TAB Key separated values:
+Inside `/etc/fstab`, add the following TAB Key separated values:  
+`vi /etc/fstab`  
 ```
 /dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
 ```
