@@ -62,3 +62,5 @@ systemctl start moosefs-chunkserver
 ```
 systemctl status moosefs-chunkserver
 ```
+![image](https://user-images.githubusercontent.com/71364527/158443977-94ab0702-712f-42da-8f0f-71ce61fe83d0.png)
+
