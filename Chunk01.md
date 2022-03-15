@@ -19,3 +19,12 @@ The commands needed are:
 
 Once you're in the .cfg, go down to the line listed below, and change the MASTER_HOST name
 ![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
+
+## Creating and Formatting a Partition on the Second Drive
+Now that we've added our Chunkserver to the Master Server, we can go ahead and create and format a partition on the second drive. This can be done using the following commands:
+
+```parted -l
+parted --align optimal /dev/scb
+(parted) mklabel gpt
+(parted) mkpart mfschunks1 0% 100%
+(parted) q```
