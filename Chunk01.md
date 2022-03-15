@@ -36,3 +36,8 @@ Once that's done, we can go ahead and install the dependency:
 yum install xfsprogs
 mkfs.xfs /dev/sdb1
 ```
+
+Inside `/etc/fstab`, add the following TAB Key separated values:
+```
+/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
+```
