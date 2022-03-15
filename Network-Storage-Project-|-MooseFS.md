@@ -1,0 +1,3 @@
+# MooseFS Installation and Configuration Guide
+### Introduction
+For this project our group consisting of Cole Davis-Brand, Nicholas Jones, Micah Kezar, and Zach Morin, configured MooseFS on a cluster of CentOS and Ubuntu 20.04 machines. The goal of this project was to deploy a Apache using a distributed file system as the storage. Our cluster required 7 different machines, 3 client machines, 2 chunkservers, 1 metalogger, and 1 master server. We also used a Windows 2016 Server with a GUI as the interface in which we accessed the MooseFS web GUI.
