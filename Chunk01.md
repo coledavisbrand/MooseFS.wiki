@@ -29,3 +29,10 @@ parted --align optimal /dev/scb
 (parted) mklabel gpt
 (parted) mkpart mfschunks1 0% 100%
 (parted) q
+```
+Once that's done, we can go ahead and install the dependency:
+
+```
+yum install xfsprogs
+mkfs.xfs /dev/sdb1
+```
