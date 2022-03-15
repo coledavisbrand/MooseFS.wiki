@@ -37,6 +37,24 @@ Install MooseFS Client and Dependencies
 
 It may be necessary to issue a apt update
 
+Mount the Client to the MooseFS Filesystem
+
+mkdir -p /root/moosemount
+
+mfsmount /root/moosemount -H <hostname of master server>
+
+If successful, an output will display an accepted connection between master and client
+
+Mount an Apache2 client
+
+in the /var/www/html/moosemount  directory: 
+
+mfsmount /var/www/html/moose -H <hostname of master server> 
+
+If successful, an output will display an accepted connection between master and client
+
+The clients should now be visible within the MooseFS GUI dashboard
+
 
 
 
