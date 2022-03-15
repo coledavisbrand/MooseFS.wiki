@@ -18,6 +18,8 @@ Now run `apt update`.
 
 After this, the MooseFS chunkserver can be installed with the command: `apt install moosefs-chunkserver`
 
+## Configuring MooseFS Chunkserver and Drives
+
 Now it is time to edit the mfschunkserver.cfg file and add the masterserver to the file so the chunkserver knows where to go. This is done with the command: `nano /etc/mfs/mfschunkserver.cfg`. In that file, make sure to set the MASTER_HOST variable to the DNS name or IP address of your masterserver, which in our case was "master-nicholas".
 
 Now it is time to set up the drive for use with MooseFS. To begin, use the command `parted -l` to list out drives on the system. In our case, the drive we were using was called "sdb" and was mounted at "/dev/sdb". After figuring out what drive to use, it is time to configure it for gpt and make it use xfs. This begins with the command: `parted --align optimal /dev/[DRIVE NAME]`. For us it was `parted --align optimal /dev/sdb`. This opens the parted command interface, where commands to configure the drive can be made. We then used the following commands:
@@ -42,6 +44,8 @@ To give privileges, run the following commands:
 `chmod 770 /mnt/mfschunks2`
 
 Then to add the mount points in the /etc/mfs/mfshdd.cfg file. This is done by editing it with nano, and then appending the directory path for the mount points, which in our case was "/mnt/mfschunks2".
+
+## Starting MooseFS Chunkserver
 
 Ending it all off with simply starting and enabling the daemon, with the commands:
 
