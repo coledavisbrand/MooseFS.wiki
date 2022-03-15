@@ -16,3 +16,8 @@ _controller_* (10.0.5.90/24): Ubuntu 20.04
 
 A client will need _apache2_ installed, pick one of the client machines and remember which one is hosting the Apache web server.  
 To install _apache2_: `sudo apt update` then `sudo apt install apache2`
+
+## Configuring the Master Server
+Add the MooseFS repository  
+`curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
+`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`
