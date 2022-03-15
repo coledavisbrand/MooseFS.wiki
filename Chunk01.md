@@ -6,7 +6,7 @@
 **Install the MooseFS Chunkserver**  
 install: `yum install moosefs-chunkserver`  
   
-**Pointing the Newly Created Chunkserver to the Master Server**
+**Pointing the Newly Created Chunkserver to the Master Server**  
 Now, we have to point the Chunkserver we created to the MooseFS Master server. This can be done by going into the .cfg for the MooseFS Chunkserver, and changing the MASTER_HOST variable to equal the name of our Master Host Server (in this case, master-nicholas).  
   
 `cd /etc/mfs`  
