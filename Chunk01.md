@@ -16,3 +16,5 @@ The commands needed are:
 `cd /etc/mfs`
 
 `vi mfschunkserver.cfg`
+
+![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
