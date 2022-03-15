@@ -26,5 +26,5 @@ A successful mount will return this:
 `mfsmount /var/www/html/moose -H <hostname of master server>`  
 
 You should now see the clients reflected in the _Mounts_ tab of the MooseFS Web GUI  
- 
-![image](https://user-images.githubusercontent.com/71033480/158449458-8fa4671d-a06c-44a4-be75-43aee45f3fb9.png)
+
+![image](https://user-images.githubusercontent.com/71033480/158450101-7f83ea2c-1e22-49cb-8687-acc8d47ac753.png)
