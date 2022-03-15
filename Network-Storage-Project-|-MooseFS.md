@@ -10,4 +10,6 @@ _client1_ (10.0.5.54/24): Ubuntu 20.04
 _client2_ (10.0.5.55/24): Ubuntu 20.04  
 _controller_* (10.0.5.90/24): Ubuntu 20.04  
 
-*controller is client3, reused from a previous assignment, any Ubuntu 20.04 machine will work
+*controller is client3, reused from a previous assignment, any Ubuntu 20.04 machine will work  
+
+A client will need _apache2_ installed, pick one of the client machines and remember which one is hosting the Apache web server.  To install _apache2_:
