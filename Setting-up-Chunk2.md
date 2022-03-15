@@ -27,6 +27,14 @@ This gets you back out of parted. Now it is time to configure it for xfs by firs
 Now it is time to add the new entry to the fstab file by using the command `nano /etc/fstab` and adding a new line at the bottom that looks like this:
 ![image](https://user-images.githubusercontent.com/71420491/158443320-6968dfb8-d5d0-4cf5-89c3-38dc1a7b77a4.png) (Those are tabs in between each value.)
 
+Now it is time to create a mount point for the drive. This done by simply creating a directory with tehe same name as given in the parted section. So for us, it was creating the directory `mkdir /mnt/mfschunks2`. After that, mount the drive with the command, `mount /mnt/mfschunks2`. Now all that is left is to give privileges, edit the mfshdd.cfg file, and start/enable the daemon.
 
+To give privileges, run the following commands: 
+
+`chown mfs:mfs /mnt/mfschunks2`
+
+`chmod 770 /mnt/mfschunks2`
+
+Then to add the mountpoints 
 
 
