@@ -22,4 +22,11 @@ Now it is time to set up the drive for use with MooseFS. To begin, use the comma
 
 `q`
 
+This gets you back out of parted. Now it is time to configure it for xfs by first installing xfsprogs with `apt install xfsprogs`. Then from there, format the new partition on sdb or what have you, with the command: `mkfs.xfs /dev/sdb1`
+
+Now it is time to add the new entry to the fstab file by using the command `nano /etc/fstab` and adding a new line at the bottom that looks like this:
+![image](https://user-images.githubusercontent.com/71420491/158443320-6968dfb8-d5d0-4cf5-89c3-38dc1a7b77a4.png) (Those are tabs in between each value.)
+
+
+
 
