@@ -25,7 +25,7 @@ To install _apache2_: `sudo apt update` then `sudo apt install apache2`
 install: `yum install moosefs-master moosefs-cgi moosefs-cgiserv moosefs-cli`  
 enable: `systemctl enable moosefs-master`  
 start: `systemctl start moosefs-master`  
-**Add Firewall Rules to allow MooseFS services to function**
+**Add Firewall Rules to allow MooseFS services to function**  
 `firewall-cmd --zone=public --add-service=http --permanent`  
 `firewall-cmd --zone=public --add-port=9419/tcp --permanent`  
 `firewall-cmd --zone=public --add-port=9420/tcp --permanent`  
