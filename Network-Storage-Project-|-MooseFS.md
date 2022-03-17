@@ -108,8 +108,8 @@ Inside `/etc/fstab`, add the following TAB key separated values:
 
 Create a directory, mount that directory, and then give permissions to the new directory:  
 
-make directory: `mkdir /mnt/mfschunks1`
-mount directory: `mount /mnt/mfschunks1`
+make directory: `mkdir /mnt/mfschunks1`  
+mount directory: `mount /mnt/mfschunks1`  
 change owner: `chown mfs:mfs /mnt/mfschunks1`  
 change permissions: `chmod 770 /mnt/mfschunks1`  
 
