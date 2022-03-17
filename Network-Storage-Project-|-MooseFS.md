@@ -127,13 +127,9 @@ At this point you should be able to see the Chunkserver that you just added to t
 ## Configuring the Ubuntu 20.04 Chunkserver
 All commands ran as root  
 
-**Add the MooseFS key**  
-To begin installing MooseFS, you need to add their key to the system  
-`wget -O - https://ppa.moosefs.com/moosefs.key | apt-key add -`  
-
-**Add the MooseFS repository**  
-`echo "deb [arch=amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`  
-update: `apt update`  
+**Add the MooseFS key and repository**  
+key: `wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -`   
+repository: `echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`  
 
 **Install the MooseFS Chunkserver**  
 `apt install moosefs-chunkserver`  
@@ -182,14 +178,14 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks2_ on a new line at the bottom of t
 
 At this point you should be able to see the Chunkserver that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
 ## Configuring MooseFS Ubuntu 20.04 Clients  
-**Add the MooseFS repository**  
-`wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -`  
-`echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`
+**Add the MooseFS key and repository**  
+key: `wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -`   
+repository: `echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`  
 
-**Install MooseFS Client and Dependencies**   
+**Install the MooseFS Client and Dependencies**   
+update: `sudo apt update` 
 `sudo apt install fuse libfuse2`  
-`sudo apt install moosefs-client`  
-update: `sudo apt update`  
+`sudo apt install moosefs-client`   
   
 **Mount the directory to the MooseFS Filesystem**  
 *Follow these steps for the clients without the apache2 web server. For the apache2 web server client, skip to the next step.  
