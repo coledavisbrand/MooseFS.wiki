@@ -183,12 +183,12 @@ key: `wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -`
 repository: `echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`  
 
 **Install the MooseFS Client and Dependencies**   
-update: `sudo apt update` 
+update: `sudo apt update`  
 `sudo apt install fuse libfuse2`  
 `sudo apt install moosefs-client`   
   
 **Mount the directory to the MooseFS Filesystem**  
-*Follow these steps for the clients without the apache2 web server. For the apache2 web server client, skip to the next step.  
+*Follow these steps for the clients without the apache2 web server. For the apache2 web server client, **skip** to the next step.  
 
 `mkdir -p /mnt/mfs`  
 `mfsmount /mnt/mfs -H <hostname of master server>`  
@@ -198,6 +198,6 @@ A successful mount will return this:
 **Mount the directory on the apache2 client**  
 `mfsmount /var/www/html/moose -H <hostname of master server>`  
 
-You should now see the clients reflected in the _Mounts_ tab of the MooseFS Web GUI  
+At this point you should be able to see the client that you just added to the cluster appear in the "Mounts" tab of the MooseFS Web GUI  
 
 ![image](https://user-images.githubusercontent.com/71033480/158450101-7f83ea2c-1e22-49cb-8687-acc8d47ac753.png)
