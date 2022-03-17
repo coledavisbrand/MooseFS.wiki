@@ -177,7 +177,7 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks2_ on a new line at the bottom of t
 `systemctl enable moosefs-chunkserver`  
 `systemctl start moosefs-chunkserver`  
 
-**Check the status of the Chunkserver** 
+**Check the status of the Chunkserver**  
 `systemctl status moosefs-chunkserver`  
 
 At this point you should be able to see the Chunkserver that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
