@@ -206,3 +206,5 @@ Repeat this process for each client on your cluster
 
 ## Test the MooseFS functionality
 Now that the entire cluster has been configured, test out the functionality by adding files to the mountpoints of one client, and then checking to see if that same file is in the mountpoint of the other clients in the cluster. If that file shows up, then you have configured MooseFS properly!
+
+In our video demo we showed this exact functionality, and showed that when we created files on the client machines that did not have the apache2 web server installed, those files still showed up on the web server. We navigated to this web server from a browser to prove this.
