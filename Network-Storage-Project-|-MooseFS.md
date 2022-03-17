@@ -94,20 +94,13 @@ parted --align optimal /dev/scb
 (parted) q
 ```
 Once that's done, we can go ahead and install the dependency:  
-  
-```
-yum install xfsprogs
-mkfs.xfs /dev/sdb1
-```
+`yum install xfsprogs`  
+`mkfs.xfs /dev/sdb1`  
 
 Inside `/etc/fstab`, add the following TAB key separated values:  
+`/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0`  
 
-```
-/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
-```
-
-Create a directory, mount that directory, and then give permissions to the new directory:  
-
+**Create a directory, mount that directory, and then give permissions to the new directory**  
 make directory: `mkdir /mnt/mfschunks1`  
 mount directory: `mount /mnt/mfschunks1`  
 change owner: `chown mfs:mfs /mnt/mfschunks1`  
@@ -120,7 +113,7 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfs_ on a new line at the bottom of the file
 `systemctl enable moosefs-chunkserver`  
 `systemctl start moosefs-chunkserver`  
 
-To check the status of the Chunkserver:
+**Check the status of the Chunkserver** 
 `systemctl status moosefs-chunkserver`  
 ![image](https://user-images.githubusercontent.com/71364527/158443977-94ab0702-712f-42da-8f0f-71ce61fe83d0.png)
 
