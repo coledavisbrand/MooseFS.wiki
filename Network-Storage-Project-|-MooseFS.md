@@ -69,7 +69,7 @@ start: `systemctl start moosefs-metalogger`
 reload: `firewall-cmd --reload`  
 
 At this point you should be able to see the Metalogger that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
-## Installing and Configuring CentOS 7 Chunkserver
+## Installing and Configuring the CentOS 7 Chunkserver
 **Add the MooseFS repository**  
 `curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
 `curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`  
@@ -122,7 +122,7 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfs_ on a new line at the bottom of the file
 ![image](https://user-images.githubusercontent.com/71364527/158443977-94ab0702-712f-42da-8f0f-71ce61fe83d0.png)  
 
 At this point you should be able to see the Chunkserver that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
-## Installing and Configuring Ubuntu 20.04 Chunkserver
+## Installing and Configuring the Ubuntu 20.04 Chunkserver
 All commands ran as root  
 
 **Add the MooseFS key**  
