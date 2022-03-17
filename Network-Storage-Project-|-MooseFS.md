@@ -127,7 +127,7 @@ At this point you should be able to see the Chunkserver that you just added to t
 All commands ran as root  
 
 **Add the MooseFS key**  
-To begin installing MooseFS, you need to add their key to the system
+To begin installing MooseFS, you need to add their key to the system  
 `wget -O - https://ppa.moosefs.com/moosefs.key | apt-key add -`  
 
 **Add the MooseFS repository**  
