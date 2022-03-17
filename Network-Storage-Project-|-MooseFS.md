@@ -77,11 +77,10 @@ At this point you should be able to see the Metalogger that you just added to th
 **Install the MooseFS Chunkserver**  
 install: `yum install moosefs-chunkserver`  
   
-**Pointing the Newly Created Chunkserver to the Master Server**  
-Now, we have to point the Chunkserver we created to the MooseFS Master server. This can be done by going into the .cfg for the MooseFS Chunkserver, and changing the MASTER_HOST variable to equal the name of our Master Host Server (in this case, master-nicholas).  
-  
-`cd /etc/mfs`  
-`vi mfschunkserver.cfg`  
+**Configure the Chunkserver to point to the Master Server**  
+change directories: `cd /etc/mfs`  
+edit config file: `vi mfsmetalogger.cfg`  
+Edit the MASTER_HOST line to reflect the hostname of the Master Server  
   
 Once you're in the .cfg, go to the line listed below, and change the MASTER_HOST name  
 ![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
