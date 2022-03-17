@@ -100,7 +100,9 @@ parted --align optimal /dev/scb
 **Edit _fstab_ config file**  
 `vi /etc/fstab`  
 Add the following TAB key separated values:  
-`/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0`  
+`
+/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
+`  
 
 **Create a directory, mount that directory, and then give permissions to the new directory**  
 make directory: `mkdir /mnt/mfschunks1`  
