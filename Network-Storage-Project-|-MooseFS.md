@@ -106,13 +106,12 @@ Inside `/etc/fstab`, add the following TAB key separated values:
 /dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
 ```
 
-Next, let's create a mount directory, mount the newly created partition, and give MooseFS the ability to make changes:  
-```
-mkdir /mnt/mfschunks1
-mount /mnt/mfschunks1
-chown mfs:mfs /mnt/mfschunks1
-chmod 770 /mnt/mfschunks1
-```
+Create a directory, mount that directory, and then give permissions to the new directory:  
+
+make directory: `mkdir /mnt/mfschunks1`
+mount directory: `mount /mnt/mfschunks1`
+change owner: `chown mfs:mfs /mnt/mfschunks1`  
+change permissions: `chmod 770 /mnt/mfschunks1`  
 
 In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfs_ on a new line at the bottom of the file. This is our mountpoint.  
 ![image](https://user-images.githubusercontent.com/71033480/158872506-0025eaf8-0dcb-4a32-adf8-170e5bb8e241.png)  
