@@ -200,4 +200,6 @@ A successful mount will return this:
 
 At this point you should be able to see the client that you just added to the cluster appear in the "Mounts" tab of the MooseFS Web GUI  
 
-![image](https://user-images.githubusercontent.com/71033480/158450101-7f83ea2c-1e22-49cb-8687-acc8d47ac753.png)
+![image](https://user-images.githubusercontent.com/71033480/158450101-7f83ea2c-1e22-49cb-8687-acc8d47ac753.png)  
+
+Repeat this process for each client on your cluster
