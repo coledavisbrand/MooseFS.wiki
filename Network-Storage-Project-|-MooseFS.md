@@ -14,6 +14,8 @@ _controller_* (10.0.5.90/24): Ubuntu 20.04
 
 *controller is client3, reused from a previous assignment, any Ubuntu 20.04 machine will work  
 
+Make sure to add DNS records, this will allow you to use hostnames in config files.
+
 A client will need _apache2_ installed, pick one of the client machines and remember which one is hosting the Apache web server.  
 To install _apache2_: `sudo apt update` then `sudo apt install apache2`
 
@@ -41,4 +43,15 @@ Example: _10.0.5.50:9425_ or _master-nicholas:9425_
   
 *The first time you access the web GUI you may be asked to enter the hostname of the master server  
   
-![image](https://user-images.githubusercontent.com/71033480/158443730-85b31aab-8724-4966-98a4-79b40e8760bb.png)
+![image](https://user-images.githubusercontent.com/71033480/158443730-85b31aab-8724-4966-98a4-79b40e8760bb.png)  
+
+
+## Configuring the Metalogger  
+**Add the MooseFS repository**  
+`curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
+`curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`  
+**Install the MooseFS Metalogger**  
+`yum install moosefs-metalogger`  
+**Configure the Metalogger to point to the Master Server**  
+change directories: `cd /etc/mfs`  
+edit config file: `vi mfsmetalogger.cfg`  
