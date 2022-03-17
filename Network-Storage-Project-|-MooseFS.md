@@ -50,8 +50,10 @@ Example: _10.0.5.50:9425_ or _master-nicholas:9425_
 **Add the MooseFS repository**  
 `curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
 `curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`  
+  
 **Install the MooseFS Metalogger**  
 `yum install moosefs-metalogger`  
+  
 **Configure the Metalogger to point to the Master Server**  
 change directories: `cd /etc/mfs`  
 edit config file: `vi mfsmetalogger.cfg`  
