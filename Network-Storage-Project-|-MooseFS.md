@@ -122,3 +122,55 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfs_ on a new line at the bottom of the file
 ![image](https://user-images.githubusercontent.com/71364527/158443977-94ab0702-712f-42da-8f0f-71ce61fe83d0.png)  
 
 At this point you should be able to see the Chunkserver that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
+## Installing and Configuring Ubuntu 20.04 Chunkserver
+All commands ran as root  
+
+**Add the MooseFS key**  
+To begin installing MooseFS, you need to add their key to the system
+`wget -O - https://ppa.moosefs.com/moosefs.key | apt-key add -`  
+
+**Add the MooseFS repository**  
+`echo "deb [arch=amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`  
+update: `apt update`  
+
+**Install the MooseFS Chunkserver**  
+`apt install moosefs-chunkserver`  
+
+**Configure the Chunkserver to point to the Master Server**  
+change directories: `cd /etc/mfs`  
+edit config file: `vi mfsmetalogger.cfg`  
+Edit the MASTER_HOST line to reflect the hostname of the Master Server  
+![image](https://user-images.githubusercontent.com/71033480/158869730-634b0967-807c-472a-a440-52fe0d1353c8.png)
+
+Now it is time to set up the drive for use with MooseFS. To begin, use the command `parted -l` to list out drives on the system. In our case, the drive we were using was called "sdb" and was mounted at "/dev/sdb". After figuring out what drive to use, it is time to configure it for gpt and make it use xfs. This begins with the command: `parted --align optimal /dev/[DRIVE NAME]`. For us it was `parted --align optimal /dev/sdb`. This opens the parted command interface, where commands to configure the drive can be made. We then used the following commands:
+
+`mklabel gpt`  
+`mkpart mfschunks2 0% 100%`  
+`q`  
+
+**Install Dependency**  
+`apt install xfsprogs`  
+
+**Format the new partition on sdb**  
+`mkfs.xfs /dev/sdb1`  
+
+Now it is time to add the new entry to the fstab file by using the command `nano /etc/fstab` and adding a new line at the bottom that looks like this:
+![image](https://user-images.githubusercontent.com/71420491/158443320-6968dfb8-d5d0-4cf5-89c3-38dc1a7b77a4.png) (Those are tabs in between each value.)
+
+Now it is time to create a mount point for the drive. This done by simply creating a directory with tehe same name as given in the parted section. So for us, it was creating the directory `mkdir /mnt/mfschunks2`. After that, mount the drive with the command, `mount /mnt/mfschunks2`. Now all that is left is to give privileges, edit the mfshdd.cfg file, and start/enable the daemon.
+
+To give privileges, run the following commands: 
+
+`chown mfs:mfs /mnt/mfschunks2`
+
+`chmod 770 /mnt/mfschunks2`
+
+Then to add the mount points in the /etc/mfs/mfshdd.cfg file. This is done by editing it with nano, and then appending the directory path for the mount points, which in our case was "/mnt/mfschunks2".
+
+## Starting MooseFS Chunkserver
+
+Ending it all off with simply starting and enabling the daemon, with the commands:
+
+`systemctl start moosefs-chunkserver.service`
+
+`systemctl enable moosefs-chunkserver.service`
