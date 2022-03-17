@@ -70,6 +70,7 @@ reload: `firewall-cmd --reload`
 
 At this point you should be able to see the Metalogger that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
 ## Installing and Configuring the CentOS 7 Chunkserver
+All commands ran as root  
 **Add the MooseFS repository**  
 `curl "https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS" > /etc/pki/rpm-gpg/RPM-GPG-KEY-MooseFS`  
 `curl "http://ppa.moosefs.com/MooseFS-3-el7.repo" > /etc/yum.repos.d/MooseFS.repo`  
