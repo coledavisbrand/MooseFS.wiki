@@ -173,10 +173,11 @@ change permissions: `chmod 770 /mnt/mfschunks2`
 In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks2_ on a new line at the bottom of the file. This is our mountpoint.  
 ![image](https://user-images.githubusercontent.com/71033480/158876723-1e4aaf09-75fd-440f-90c1-bf1c1a9ccbaa.png)
 
-## Starting MooseFS Chunkserver
+**Enable and start the MooseFS Chunkserver**  
+`systemctl enable moosefs-chunkserver`  
+`systemctl start moosefs-chunkserver`  
 
-Ending it all off with simply starting and enabling the daemon, with the commands:
+**Check the status of the Chunkserver** 
+`systemctl status moosefs-chunkserver`  
 
-`systemctl start moosefs-chunkserver.service`
-
-`systemctl enable moosefs-chunkserver.service`
+At this point you should be able to see the Chunkserver that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
