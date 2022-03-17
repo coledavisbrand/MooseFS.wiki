@@ -14,7 +14,7 @@ _controller_* (10.0.5.90/24): Ubuntu 20.04
 
 *controller is client3, reused from a previous assignment, any Ubuntu 20.04 machine will work  
 
-Make sure to add DNS records, this will allow you to use hostnames in config files.
+Make sure to add DNS records, this will allow you to use hostnames in config files. All boxes should be able to ping each other by hostname before you start configuring MooseFS
 
 A client will need _apache2_ installed, pick one of the client machines and remember which one is hosting the Apache web server.  
 To install _apache2_: `sudo apt update` then `sudo apt install apache2`
@@ -181,3 +181,27 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks2_ on a new line at the bottom of t
 `systemctl status moosefs-chunkserver`  
 
 At this point you should be able to see the Chunkserver that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI  
+## Configuring MooseFS Ubuntu 20.04 Clients  
+**Add the MooseFS repository**  
+`wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -`  
+`echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`
+
+**Install MooseFS Client and Dependencies**   
+`sudo apt install fuse libfuse2`  
+`sudo apt install moosefs-client`  
+update: `sudo apt update`  
+  
+**Mount the directory to the MooseFS Filesystem**  
+*Follow these steps for the clients without the apache2 web server. For the apache2 web server client, skip to the next step.  
+
+`mkdir -p /mnt/mfs`  
+`mfsmount /mnt/mfs -H <hostname of master server>`  
+A successful mount will return this:  
+![image](https://user-images.githubusercontent.com/71033480/158446970-5f8d088a-bfee-41ad-a36b-a69edd2d9e33.png)  
+  
+**Mount the directory on the apache2 client**  
+`mfsmount /var/www/html/moose -H <hostname of master server>`  
+
+You should now see the clients reflected in the _Mounts_ tab of the MooseFS Web GUI  
+
+![image](https://user-images.githubusercontent.com/71033480/158450101-7f83ea2c-1e22-49cb-8687-acc8d47ac753.png)
