@@ -83,7 +83,7 @@ edit config file: `vi mfsmetalogger.cfg`
 Edit the MASTER_HOST line to reflect the hostname of the Master Server  
 ![image](https://user-images.githubusercontent.com/71033480/158869730-634b0967-807c-472a-a440-52fe0d1353c8.png)
 
-**Creating and Formatting a Partition on the Second Drive**  
+**Create and Format a Partition on the Second Drive**  
 Now that we've added our Chunkserver to the Master Server, we can go ahead and create and format a partition on the second drive.   
   
 ```
