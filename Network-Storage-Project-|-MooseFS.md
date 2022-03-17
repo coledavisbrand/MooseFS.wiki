@@ -81,9 +81,7 @@ install: `yum install moosefs-chunkserver`
 change directories: `cd /etc/mfs`  
 edit config file: `vi mfsmetalogger.cfg`  
 Edit the MASTER_HOST line to reflect the hostname of the Master Server  
-  
-Once you're in the .cfg, go to the line listed below, and change the MASTER_HOST name  
-![image](https://user-images.githubusercontent.com/71364527/158441387-d682714c-0260-4146-b897-399ec127d249.png)
+![image](https://user-images.githubusercontent.com/71033480/158869730-634b0967-807c-472a-a440-52fe0d1353c8.png)
 
 **Creating and Formatting a Partition on the Second Drive**  
 Now that we've added our Chunkserver to the Master Server, we can go ahead and create and format a partition on the second drive.   
