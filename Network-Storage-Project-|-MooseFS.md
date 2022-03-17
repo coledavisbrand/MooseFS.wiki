@@ -112,7 +112,7 @@ change owner: `chown mfs:mfs /mnt/mfschunks1`
 change permissions: `chmod 770 /mnt/mfschunks1`  
 
 **Edit _mfshdd_ config file with mountpoint**  
-In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfs_ on a new line at the bottom of the file. This is our mountpoint.  
+In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks1_ on a new line at the bottom of the file. This is our mountpoint.  
 ![image](https://user-images.githubusercontent.com/71033480/158872506-0025eaf8-0dcb-4a32-adf8-170e5bb8e241.png)  
 
 **Enable and start the MooseFS Chunkserver**  
@@ -170,8 +170,8 @@ change owner: `chown mfs:mfs /mnt/mfschunks2`
 change permissions: `chmod 770 /mnt/mfschunks2`  
 
 **Edit _mfshdd_ config file with mountpoint**  
-In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfs_ on a new line at the bottom of the file. This is our mountpoint.  
-![image](https://user-images.githubusercontent.com/71033480/158872506-0025eaf8-0dcb-4a32-adf8-170e5bb8e241.png)
+In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks2_ on a new line at the bottom of the file. This is our mountpoint.  
+![image](https://user-images.githubusercontent.com/71033480/158876723-1e4aaf09-75fd-440f-90c1-bf1c1a9ccbaa.png)
 
 ## Starting MooseFS Chunkserver
 
