@@ -203,3 +203,6 @@ At this point you should be able to see the client that you just added to the cl
 ![image](https://user-images.githubusercontent.com/71033480/158450101-7f83ea2c-1e22-49cb-8687-acc8d47ac753.png)  
 
 Repeat this process for each client on your cluster
+
+## Test the MooseFS functionality
+Now that the entire cluster has been configured, test out the functionality by adding files to the mountpoints of one client, and then checking to see if that same file is in the mountpoint of the other clients in the cluster. If that file shows up, then you have configured MooseFS properly!
