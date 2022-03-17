@@ -122,7 +122,7 @@ Lastly, all we have to do now is start our Chunkserver.
 systemctl enable moosefs-chunkserver
 systemctl start moosefs-chunkserver
 ```
-(Optional) But you can check the status of the Chunkserver using:
+To check the status of the Chunkserver:
 ```
 systemctl status moosefs-chunkserver
 ```
