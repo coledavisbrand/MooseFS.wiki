@@ -59,3 +59,7 @@ change directories: `cd /etc/mfs`
 edit config file: `vi mfsmetalogger.cfg`  
 Edit the MASTER_HOST line to reflect the hostname of the Master Server  
 ![image](https://user-images.githubusercontent.com/71033480/158869730-634b0967-807c-472a-a440-52fe0d1353c8.png)
+
+**Enable and start the MooseFS Metalogger**  
+enable: `systemctl enable moosefs-metalogger`  
+start: `systemctl start moosefs-metalogger` 
