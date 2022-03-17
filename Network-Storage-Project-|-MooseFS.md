@@ -93,10 +93,11 @@ parted --align optimal /dev/scb
 (parted) mkpart mfschunks1 0% 100%
 (parted) q
 ```
-Once that's done, we can go ahead and install the dependency:  
+**Install the dependency**   
 `yum install xfsprogs`  
 `mkfs.xfs /dev/sdb1`  
 
+**Edit _fstab_ config file**  
 Inside `/etc/fstab`, add the following TAB key separated values:  
 `/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0`  
 
