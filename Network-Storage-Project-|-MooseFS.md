@@ -66,4 +66,6 @@ start: `systemctl start moosefs-metalogger`
   
 **Add Firewall Rules to allow the MooseFS services to function**  
 `firewall-cmd --zone=public --add-port=9422/tcp --permanent`  
-reload: `firewall-cmd --reload`
+reload: `firewall-cmd --reload`  
+
+At this point you should be able to see the Metalogger that you just added to the cluster appear in the "Servers" tab of the MooseFS Web GUI
