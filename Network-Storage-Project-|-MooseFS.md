@@ -35,7 +35,7 @@ start: `systemctl start moosefs-master`
 `firewall-cmd --zone=public --add-port=9425/tcp --permanent`  
 reload: `firewall-cmd --reload`  
   
-**Navigate to the MooseFS Web Gui**  
+**Navigate to the MooseFS Web GUI**  
 Using a browser on mgmt01, navigate to the IP or hostname of the master server on port 9425.  
 Example: _10.0.5.50:9425_ or _master-nicholas:9425_  
   
