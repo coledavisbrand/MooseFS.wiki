@@ -29,7 +29,7 @@ install: `yum install moosefs-master moosefs-cgi moosefs-cgiserv moosefs-cli`
 enable: `systemctl enable moosefs-master`  
 start: `systemctl start moosefs-master` 
    
-**Add Firewall Rules to allow MooseFS services to function**  
+**Add Firewall Rules to the allow MooseFS services to function**  
 `firewall-cmd --zone=public --add-service=http --permanent`  
 `firewall-cmd --zone=public --add-port=9419/tcp --permanent`  
 `firewall-cmd --zone=public --add-port=9420/tcp --permanent`  
@@ -62,4 +62,8 @@ Edit the MASTER_HOST line to reflect the hostname of the Master Server
 
 **Enable and start the MooseFS Metalogger**  
 enable: `systemctl enable moosefs-metalogger`  
-start: `systemctl start moosefs-metalogger` 
+start: `systemctl start moosefs-metalogger`  
+  
+**Add Firewall Rules to allow the MooseFS services to function**  
+`firewall-cmd --zone=public --add-port=9422/tcp --permanent`  
+reload: `firewall-cmd --reload`
