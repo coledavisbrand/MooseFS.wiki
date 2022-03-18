@@ -124,7 +124,7 @@ In _/etc/mfs/mfshdd.cfg_, add _/mnt/mfschunks1_ on a new line at the bottom of t
 `systemctl enable moosefs-chunkserver`  
 `systemctl start moosefs-chunkserver`  
 
-**Check the status of the Chunkserver** 
+**Check the status of the Chunkserver**  
 `systemctl status moosefs-chunkserver`  
 ![image](https://user-images.githubusercontent.com/71364527/158443977-94ab0702-712f-42da-8f0f-71ce61fe83d0.png)  
 
