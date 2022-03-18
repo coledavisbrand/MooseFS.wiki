@@ -137,6 +137,7 @@ key: `wget -O -https://ppa.moosefs.com/moosefs.key | apt-key add -`
 repository: `echo "deb [arch-amd64] http://ppa.moosefs.com/moosefs-3/apt/ubuntu/focal focal main" > /etc/apt/sources.list.d/moosefs.list`  
 
 **Install the MooseFS Chunkserver**  
+`apt update`  
 `apt install moosefs-chunkserver`  
 
 **Configure the Chunkserver to point to the Master Server**  
