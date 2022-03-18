@@ -161,7 +161,7 @@ Now it is time to set up the drive for use with MooseFS. To begin, use the comma
 `vi /etc/fstab`  
 Add the following TAB key separated values:  
 ```
-/dev/sdb1/     /mnt/mfschunks1     xfs     defaults     0     0
+/dev/sdb1/     /mnt/mfschunks2     xfs     defaults     0     0
 ```  
 
 **Create a directory, mount that directory, and then give permissions to the new directory**  
