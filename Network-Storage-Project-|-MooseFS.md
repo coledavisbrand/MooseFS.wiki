@@ -202,7 +202,7 @@ A successful mount will return this:
 ![image](https://user-images.githubusercontent.com/71033480/158446970-5f8d088a-bfee-41ad-a36b-a69edd2d9e33.png)  
   
 **Mount the directory on the apache2 client**  
-`mfsmount /var/www/html/moose -H <hostname of master server>`  
+`mfsmount /var/www/html/moosemount -H <hostname of master server>`  
 
 At this point you should be able to see the client that you just added to the cluster appear in the "Mounts" tab of the MooseFS Web GUI  
 
